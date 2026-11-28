@@ -1,0 +1,38 @@
+{
+  "name": "@nakshi/genui-eval",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Measure how a model writes @nakshi/genui answer blocks: shape, validity, repairs, grounding and time to first block",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@nakshi/genui": "^1.0.0"
+  },
+  "devDependencies": {
+    "@nakshi/genui-blocks": "^1.0.0",
+    "zod": "^3.24.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nakshi-ai/genui-eval.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nakshi-ai/genui-eval/issues"
+  },
+  "homepage": "https://github.com/nakshi-ai/genui-eval#readme"
+}
