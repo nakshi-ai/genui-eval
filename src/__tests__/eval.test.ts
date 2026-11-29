@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'bun:test';
 import { createDefaultCatalog } from '@nakshi/genui-blocks';
-import { buildPrompt, cases, percentile, readStrictly, runEval, scoreAnswer, summarize, timeStream, type EvalCase } from './index';
+import { buildPrompt, cases, percentile, readStrictly, runEval, scoreAnswer, summarize, timeStream, type EvalCase } from '../index';
 
 const catalog = createDefaultCatalog();
 const fence = (type: string, body: string) => `\`\`\`ui:${type}\n${body}\n\`\`\``;
